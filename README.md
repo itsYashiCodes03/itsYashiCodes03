@@ -76,7 +76,9 @@
 <h2 align="center">🧠 LeetCode Progress</h2>
 
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/yashi_codes?theme=dark&font=Karma&ext=heatmap" alt="LeetCode Stats" />
+  <a href="https://leetcode.com/u/yashi_codes/">
+    <img src="https://leetcard.jacoblin.cool/yashi_codes?theme=dark&font=Karma&ext=heatmap&width=550" width="550" alt="LeetCode Stats" />
+  </a>
 </p>
 
 ---
@@ -97,7 +99,6 @@
 <p align="center">
   <i>"Code. Analyze. Learn. Repeat."</i> 🚀
 </p>
-
 
 
 ---
