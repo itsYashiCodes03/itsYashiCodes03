@@ -1,84 +1,97 @@
 # yashi2006singh
-<h1 align="center">Yashi Singh</h1>
+<h1 align="center">✨ Yashi Singh ✨</h1>
+
+<h3 align="center">• Computer Science Student (AI & Data Science) • Developer</h3>
 
 <p align="center">
-  <b>• AI & Data Science Student • Machine Learning Enthusiast •</b>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=AI+%26+Data+Science+Enthusiast;Problem+Solver+%7C+DSA+in+Java+%26+C;Building+Data-Driven+Solutions" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  Learning in public • One commit at a time
+  💻 Building intelligent, data-driven solutions with code 🚀
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=itsYashiCodes03&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
 ---
 
-<h2 align="center">🚀 About Me</h2>
+## 🌐 Connect With Me
 
-- 🎓 B.Tech student in Computer Science (AI & Data Science)
-- 🤖 Learning Machine Learning & Deep Learning
-- 📊 Exploring Data Analysis & Visualization with Python
-- 🌱 Practicing Data Structures & Algorithms in Java
-- 🧠 Building small AI/ML projects and notebooks
-- 🎯 Consistently solving LeetCode problems
-
----
-
-<h2 align="center">🌐 Connect With Me</h2>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/yashi-singh-7725a535b/">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
-  <a href="https://leetcode.com/u/yashi_codes/">
-    <img src="https://skillicons.dev/icons?i=leetcode" />
+<p align="left">
+  <a href="mailto:yashisingh314@gmail.com">
+    <img src="https://img.shields.io/badge/Email-yashisingh314%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/itsYashiCodes03">
-    <img src="https://skillicons.dev/icons?i=github" />
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/yashi-singh-7725a535b/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://leetcode.com/u/yashi_codes/">
+    <img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" alt="LeetCode" />
   </a>
 </p>
 
 ---
 
-<h2 align="center">💻 Tech Stack</h2>
+## 🚀 Tech Stack
 
-<h3 align="center">Languages</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,c,mysql" />
+### 💻 Languages & Databases
+<p align="left">
+  <a href="https://www.java.com" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=java" alt="Java" width="48" height="48"/>
+  </a>
+  <a href="https://www.python.org" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=python" alt="Python" width="48" height="48"/>
+  </a>
+  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=c" alt="C" width="48" height="48"/>
+  </a>
+  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" width="48" height="48"/>
+  </a>
 </p>
 
-<h3 align="center">AI / ML & Data Science</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,pandas,numpy,opencv" />
-</p>
-
-<h3 align="center">Tools</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
-
----
-
-<h2 align="center">🔭 Currently Learning</h2>
-
-<p align="center">
-  Machine Learning • Deep Learning • Neural Networks • Data Visualization • DSA
-</p>
-
----
-
-<h2 align="center">📊 GitHub Statistics</h2>
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=itsYashiCodes03&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsYashiCodes03&layout=compact&theme=tokyonight&hide_border=true" />
+### 🛠 Tools & Workflow
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" alt="Tools" />
 </p>
 
 ---
 
-<h2 align="center">🔥 GitHub Streak</h2>
+## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=itsYashiCodes03&theme=tokyonight&hide_border=true" />
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=itsYashiCodes03&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
 </p>
+
+<p align="left">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=itsYashiCodes03&theme=tokyonight" alt="GitHub Streak" />
+</p>
+
+---
+
+## 🧠 LeetCode Progress
+
+<p align="left">
+  <img src="https://leetcard.jacoblin.cool/yashi_codes?theme=dark&font=Karma&ext=heatmap" alt="LeetCode Stats" />
+</p>
+
+---
+
+## 🧠 Current Focus
+- 🤖 Artificial Intelligence & Data Science
+- 📊 Data Analysis & Relational Databases (MySQL)
+- 🔥 Data Structures & Algorithms (Java & C)
+- 💻 Building Python & Java Projects
+
+---
+
+## 💡 Quote
+> *"Code. Analyze. Learn. Repeat."* 🚀
+
 
 
 ---
