@@ -1,7 +1,7 @@
 # yashi2006singh
-<!-- Header Wave Banner (Fast Static/Reliable Mirror) -->
+<!-- Header Wave Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:1e3a8a,100:38bdf8&height=160&section=header&text=Yashi%20Singh&fontSize=44&fontColor=ffffff&fontAlignY=42&desc=Computer%20Science%20Student%20(AI%20%26%20Data%20Science)%20%7C%20Developer&descAlignY=65&descSize=16" width="100%" alt="Yashi Singh Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:1e3a8a,100:38bdf8&height=160&section=header&text=Yashi%20Singh&fontSize=44&fontColor=ffffff&fontAlignY=42&desc=Computer%20Science%20Student%20(AI%20and%20Data%20Science)%20%7C%20Developer&descAlignY=65&descSize=16" width="100%" alt="Yashi Singh Header Banner" />
 </p>
 
 <p align="center">
@@ -103,7 +103,8 @@
 
 <!-- Footer Banner -->
 <p align="center">
-  <img src="
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:38bdf8,50:1e3a8a,100:0f172a&height=60&section=footer" width="100%" alt="Footer Banner" />
+</p>
 
 ---
 
