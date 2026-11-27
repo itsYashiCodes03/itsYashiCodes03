@@ -17,9 +17,9 @@
 
 ---
 
-## 🌐 Connect With Me
+<h2 align="center">🌐 Connect With Me</h2>
 
-<p align="left">
+<p align="center">
   <a href="mailto:yashisingh314@gmail.com">
     <img src="https://img.shields.io/badge/Email-yashisingh314%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -36,10 +36,10 @@
 
 ---
 
-## 🚀 Tech Stack
+<h2 align="center">🚀 Tech Stack</h2>
 
-### 💻 Languages & Databases
-<p align="left">
+<h3 align="center">💻 Languages & Databases</h3>
+<p align="center">
   <a href="https://www.java.com" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=java" alt="Java" width="48" height="48"/>
   </a>
@@ -54,43 +54,49 @@
   </a>
 </p>
 
-### 🛠 Tools & Workflow
-<p align="left">
+<h3 align="center">🛠 Tools & Workflow</h3>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" alt="Tools" />
 </p>
 
 ---
 
-## 📊 GitHub Stats
+<h2 align="center">📊 GitHub Stats</h2>
 
-<p align="left">
+<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=itsYashiCodes03&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
 </p>
 
-<p align="left">
+<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=itsYashiCodes03&theme=tokyonight" alt="GitHub Streak" />
 </p>
 
 ---
 
-## 🧠 LeetCode Progress
+<h2 align="center">🧠 LeetCode Progress</h2>
 
-<p align="left">
+<p align="center">
   <img src="https://leetcard.jacoblin.cool/yashi_codes?theme=dark&font=Karma&ext=heatmap" alt="LeetCode Stats" />
 </p>
 
 ---
 
-## 🧠 Current Focus
-- 🤖 Artificial Intelligence & Data Science
-- 📊 Data Analysis & Relational Databases (MySQL)
-- 🔥 Data Structures & Algorithms (Java & C)
-- 💻 Building Python & Java Projects
+<h2 align="center">🧠 Current Focus</h2>
+
+<p align="center">
+  🤖 Artificial Intelligence & Data Science<br>
+  📊 Data Analysis & Relational Databases (MySQL)<br>
+  🔥 Data Structures & Algorithms (Java & C)<br>
+  💻 Building Python & Java Projects
+</p>
 
 ---
 
-## 💡 Quote
-> *"Code. Analyze. Learn. Repeat."* 🚀
+<h2 align="center">💡 Quote</h2>
+
+<p align="center">
+  <i>"Code. Analyze. Learn. Repeat."</i> 🚀
+</p>
 
 
 
