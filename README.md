@@ -4,7 +4,7 @@
 <h3 align="center">• Computer Science Student (AI & Data Science) • Developer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=AI+%26+Data+Science+Enthusiast;Problem+Solver+%7C+DSA+in+Java+%26+C;Building+Data-Driven+Solutions" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=AI+%26+Data+Science+Enthusiast;Problem+Solver+%7C+DSA+in+Java;Building+Data-Driven+Solutions" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -88,7 +88,7 @@
 <p align="center">
   🤖 Artificial Intelligence & Data Science<br>
   📊 Data Analysis & Relational Databases (MySQL)<br>
-  🔥 Data Structures & Algorithms (Java & C)<br>
+  🔥 Data Structures & Algorithms (Java)<br>
   💻 Building Python & Java Projects
 </p>
 
@@ -99,7 +99,6 @@
 <p align="center">
   <i>"Code. Analyze. Learn. Repeat."</i> 🚀
 </p>
-
 
 ---
 
