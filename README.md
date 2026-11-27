@@ -79,3 +79,12 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=itsYashiCodes03&theme=tokyonight&hide_border=true" />
 </p>
+
+
+---
+
+<h2 align="center">🐍 Contribution Snake</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/itsYashiCodes03/itsYashiCodes03/output/github-snake-dark.svg" alt="Contribution snake" />
+</p>
