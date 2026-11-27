@@ -11,10 +11,6 @@
   💻 Building intelligent, data-driven solutions with code 🚀
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=itsYashiCodes03&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
-
 ---
 
 <h2 align="center">🌐 Connect With Me</h2>
