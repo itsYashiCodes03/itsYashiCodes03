@@ -1,11 +1,11 @@
 # yashi2006singh
-<!-- Header Wave Banner -->
+<!-- Header Wave Banner (Fast Static/Reliable Mirror) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:38bdf8&height=200&section=header&text=Yashi%20Singh&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20Student%20(AI%20%26%20Data%20Science)%20%7C%20Developer&descAlignY=58&descSize=17" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:1e3a8a,100:38bdf8&height=160&section=header&text=Yashi%20Singh&fontSize=44&fontColor=ffffff&fontAlignY=42&desc=Computer%20Science%20Student%20(AI%20%26%20Data%20Science)%20%7C%20Developer&descAlignY=65&descSize=16" width="100%" alt="Yashi Singh Header Banner" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=AI+%26+Data+Science+Enthusiast;Problem+Solver+%7C+DSA+in+Java;Building+Data-Driven+Solutions" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=AI+%26+Data+Science+Enthusiast;Problem+Solver+%7C+DSA+in+Java;Building+Data-Driven+Solutions" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -37,18 +37,10 @@
 
 <h3 align="center">💻 Languages & Databases</h3>
 <p align="center">
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=java" alt="Java" width="48" height="48"/>
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=python" alt="Python" width="48" height="48"/>
-  </a>
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=c" alt="C" width="48" height="48"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" width="48" height="48"/>
-  </a>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
 </p>
 
 <h3 align="center">🤖 AI & Data Science</h3>
@@ -62,7 +54,10 @@
 
 <h3 align="center">🛠 Tools & Workflow</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" alt="Tools" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 </p>
 
 ---
@@ -70,11 +65,11 @@
 <h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=itsYashiCodes03&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=itsYashiCodes03&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=itsYashiCodes03&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=itsYashiCodes03&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
@@ -106,10 +101,9 @@
   <i>"Code. Analyze. Learn. Repeat."</i> 🚀
 </p>
 
-<!-- Footer Wave Banner -->
+<!-- Footer Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:1e3a8a,100:0f172a&height=120&section=footer" width="100%" />
-</p>
+  <img src="
 
 ---
 
