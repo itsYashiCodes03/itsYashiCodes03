@@ -122,3 +122,45 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 👋 Hi, I'm Yashi Singh
+
+### 🎓 B.Tech Student | 🤖 AI & Data Science Enthusiast
+
+## 💫 About Me:
+
+BTech CSE Student | Java & DSA Enthusiast | Exploring Web Development & AI/ML | Building projects and learning something new every day. 🚀
+
+## 🌐 Socials:
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yashi-singh-7725a535b/) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yashisingh314@gmail.com) [![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=flat&logo=LeetCode&logoColor=#d16c06)](https://leetcode.com/u/yashi_codes/)
+
+## 💻 Tech Stack:
+
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+
+## 🏆 LeetCode Stats & Streak 🏆
+
+![LeetCode Stats](https://leetcard.jacoblin.cool/yashi_codes?theme=dark&font=Karma&ext=heatmap)
+
+---
+⭐ _"Driven by curiosity, powered by code."_
+
+
+
+
