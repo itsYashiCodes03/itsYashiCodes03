@@ -47,9 +47,8 @@
 <h2 align="center">🏆 LeetCode Streak Badges 🏆</h2>
 
 <div align="center">
-  <img src="https://leetcode-badge-showcase.vercel.app/api?username=yashi_codes&theme=github-dark&animated=true" alt="LeetCode Badges" />
+  <img src="https://leetcode-badge-showcase.vercel.app/api?username=yashi_codes&animated=true&theme=github-dark&limit=12" alt="3D Animated LeetCode Badges" />
 </div>
-
 
 
 
