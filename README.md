@@ -44,12 +44,19 @@
 </p>
 
 
+
+html = f'''
+<div align="center">
+  <img src="{icon}"
+       alt="50 Days Badge"
+       width="220" />
+</div>
+'''
 <h2 align="center">🏆 LeetCode Streak Badges 🏆</h2>
 
-<div align="center">
-  <img src="https://leetcode-badge-showcase.vercel.app/api?username=yashi_codes&animated=true&theme=github-dark&limit=12" alt="3D Animated LeetCode Badges" />
-</div>
+<!-- START_LEETCODE_BADGES -->
 
+<!-- END_LEETCODE_BADGES -->
 
 
 
