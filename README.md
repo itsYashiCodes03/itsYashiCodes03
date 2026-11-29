@@ -112,3 +112,22 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/itsYashiCodes03/itsYashiCodes03/output/github-snake-dark.svg" alt="Contribution snake" />
 </p>
+
+
+
+## 🏆 LeetCode Streak Badges 🏆
+
+<p align="left">
+  <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/">
+    <img src="https://assets.leetcode.com/static_assets/marketing/lg50.png" alt="50 Days Streak" width="120" />
+  </a>
+  <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/">
+    <img src="https://assets.leetcode.com/static_assets/marketing/lg100.png" alt="100 Days Streak" width="120" />
+  </a>
+  <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/">
+    <img src="https://assets.leetcode.com/static_assets/marketing/lg200.png" alt="200 Days Streak" width="120" />
+  </a>
+  <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/">
+    <img src="https://assets.leetcode.com/static_assets/marketing/lg365.png" alt="365 Days Streak" width="120" />
+  </a>
+</p>
