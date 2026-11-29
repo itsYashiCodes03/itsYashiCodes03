@@ -1,0 +1,64 @@
+name: Update Animated LeetCode Badges
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # Automatically checks for new badges daily
+  workflow_dispatch:
+
+jobs:
+  update-badges:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch and Update Animated LeetCode Badges
+        env:
+          LEETCODE_USER: yashi_codes
+        run: |
+          python3 -c '
+          import os, re, urllib.request, json
+
+          user = os.environ["LEETCODE_USER"]
+          query = {"query": "query($u:String!){matchedUser(username:$u){badges{displayName icon}}}", "variables": {"u": user}}
+          req = urllib.request.Request(
+              "https://leetcode.com/graphql",
+              data=json.dumps(query).encode(),
+              headers={"Content-Type": "application/json", "User-Agent": "Mozilla/5.0"}
+          )
+          data = json.loads(urllib.request.urlopen(req).read().decode())
+          badges = data["data"]["matchedUser"]["badges"]
+
+          html = "<p align=\"left\">\n"
+          for b in badges:
+              icon = b["icon"] if b["icon"].startswith("http") else "https://leetcode.com" + b["icon"]
+              # Swap static .png for LeetCode animated .gif if available
+              if icon.endswith(".png"):
+                  gif_url = icon[:-4] + ".gif"
+                  try:
+                      check = urllib.request.Request(gif_url, method="HEAD", headers={"User-Agent": "Mozilla/5.0"})
+                      if urllib.request.urlopen(check).status == 200:
+                          icon = gif_url
+                  except Exception:
+                      pass
+              html += f"  <a href=\"https://leetcode.com/u/{user}/\"><img src=\"{icon}\" alt=\"{b[\"displayName\"]}\" width=\"120\" /></a>\n"
+          html += "</p>"
+
+          with open("README.md", "r", encoding="utf-8") as f:
+              content = f.read()
+
+          updated = re.sub(
+              r"<!-- START_LEETCODE_BADGES -->.*?<!-- END_LEETCODE_BADGES -->",
+              f"<!-- START_LEETCODE_BADGES -->\n{html}\n<!-- END_LEETCODE_BADGES -->",
+              content,
+              flags=re.DOTALL
+          )
+          with open("README.md", "w", encoding="utf-8") as f:
+              f.write(updated)
+          '
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update animated LeetCode badges" && git push)
