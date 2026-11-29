@@ -45,18 +45,6 @@
 
 
 
-html = f'''
-<div align="center">
-  <img src="{icon}"
-       alt="50 Days Badge"
-       width="220" />
-</div>
-'''
-<h2 align="center">🏆 LeetCode Streak Badges 🏆</h2>
-
-<!-- START_LEETCODE_BADGES -->
-
-<!-- END_LEETCODE_BADGES -->
 
 
 
