@@ -43,6 +43,18 @@
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
 </p>
 
+
+<h2 align="center">🏆 LeetCode Streak Badges 🏆</h2>
+
+<div align="center">
+  <img src="https://leetcode-badge-showcase.vercel.app/api?username=yashi_codes&theme=github-dark&animated=true" alt="LeetCode Badges" />
+</div>
+
+
+
+
+
+   
 <h3 align="center">🤖 AI & Data Science</h3>
 <p align="center">
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
