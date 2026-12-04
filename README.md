@@ -92,8 +92,13 @@ I enjoy exploring different areas of computer science, strengthening my programm
 \<p align="center">
 &#x20; ⭐ Thanks for visiting my profile! Let's connect and build something amazing.
 \</p>
+## 🧊 3D Contribution Graph
 
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
+</p>
 
+![](./profile-3d-contrib/profile-green-animate.svg)
 
 
 
